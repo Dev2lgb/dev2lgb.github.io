@@ -12,6 +12,7 @@ are public.
 | App | Privacy | Support |
 | --- | --- | --- |
 | [OpenSnore](opensnore/) | [privacy.html](opensnore/privacy.html) | [support.html](opensnore/support.html) |
+| [YouTube 업로드 도구](youtube/) (Google OAuth) | [privacy.html](youtube/privacy.html) | [terms.html](youtube/terms.html) |
 
 ## Updating
 

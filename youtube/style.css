@@ -1,0 +1,125 @@
+/* Same night palette as the app, so the store pages and the product read as
+   one thing. Deliberately tiny: these are required-URL pages, not a site. */
+
+:root {
+  --night: #05070f;
+  --surface: #0c1120;
+  --outline: #222c4a;
+  --primary: #8e7bff;
+  --still: #6fe3d4;
+  --text: #eaecf8;
+  --muted: #98a0c0;
+  --faint: #5a6484;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--night);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto,
+    "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-text-size-adjust: 100%;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem 5rem;
+}
+
+main.plain {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 2.75rem 0 0.75rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+p { margin: 0 0 1rem; }
+
+.meta {
+  color: var(--faint);
+  font-size: 0.85rem;
+  margin-bottom: 2rem;
+}
+
+.summary {
+  margin: 1.75rem 0 0;
+  padding: 1.25rem 1.4rem;
+  background: linear-gradient(180deg, #111830, #0a0f1d);
+  border: 1px solid var(--outline);
+  border-radius: 16px;
+  color: var(--muted);
+}
+
+ul {
+  margin: 0 0 1rem;
+  padding-left: 1.2rem;
+  color: var(--muted);
+}
+
+li { margin-bottom: 0.5rem; }
+
+strong { color: var(--text); font-weight: 600; }
+em { color: var(--text); font-style: normal; font-weight: 500; }
+
+p, li { color: var(--muted); }
+.summary strong { color: var(--text); }
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(142, 123, 255, 0.35);
+}
+
+a:hover,
+a:focus-visible { border-bottom-color: var(--primary); }
+
+a:focus-visible {
+  outline: 2px solid var(--still);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--outline);
+}
+
+main.plain .links {
+  margin-top: 2rem;
+  border-top: none;
+  padding-top: 0;
+}
